@@ -31,7 +31,6 @@ requirements:
     - pip >=18.0
     - dictdiffer
     - qasync >=0.10.0
-    - typing-extensions
     - packaging
     - numpy
     - truststore
